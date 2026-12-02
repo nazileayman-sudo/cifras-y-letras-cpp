@@ -49,8 +49,14 @@ The dictionary files in `data/` are sample word lists. The numbers solver uses r
 
 ## Contributors
 
-- **Ayman Nazile El Atifi** — game flow (`juegos`, `main`), integration and build files.
-- **Aaron Bazley Rysdale** — `bolsaletras`, `cifras`, `diccionario`, `infopalabra` and `letras` modules (headers and implementations whose headers say `Created by aarry`).
+This project was developed collaboratively by:
+
+- Ayman Nazile El Atifi
+- Aaron Bazley Rysdale
+- Maria Alejandra Aranda Zúñiga
+- Fabio Pugliese Villegas
+
+Work was divided among team members and later integrated into the final project.
 
 ## License
 
