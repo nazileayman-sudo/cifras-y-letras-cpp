@@ -47,6 +47,11 @@ The arguments are the game mode, the dictionary file, the number of letters and 
 
 The dictionary files in `data/` are sample word lists. The numbers solver uses recursive backtracking, so it can be slow on large inputs.
 
+## Contributors
+
+- **Ayman Nazile El Atifi** — game flow (`juegos`, `main`), integration and build files.
+- **Aaron Bazley Rysdale** — `bolsaletras`, `cifras`, `diccionario`, `infopalabra` and `letras` modules (headers and implementations whose headers say `Created by aarry`).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
