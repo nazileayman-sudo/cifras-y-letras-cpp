@@ -53,8 +53,6 @@ This project was developed collaboratively by:
 
 - Ayman Nazile El Atifi
 - Aaron Bazley Rysdale
-- Maria Alejandra Aranda Zúñiga
-- Fabio Pugliese Villegas
 
 Work was divided among team members and later integrated into the final project.
 
