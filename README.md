@@ -1,87 +1,52 @@
-# Cifras y Letras – C++ Game Engine
+# Cifras y Letras (C++)
 
-## Overview
-Cifras y Letras is a C++ implementation of the classic Spanish word-and-numbers game. The project combines dictionary-driven word validation with an algorithmic solver for the numbers round, providing a complete command-line gameplay experience. It demonstrates practical software engineering skills in modular C++ design, data processing, and algorithmic problem solving.
+This is a command-line version of the Spanish game *Cifras y Letras*, written in C++. I built it as a C++ project to practice classes, STL containers, file parsing and backtracking.
 
-## Features
-- **Letters mode**: generates random letter sets, validates player input, and finds valid dictionary solutions.
-- **Numbers mode**: searches for exact solutions and best approximations using recursive backtracking over arithmetic operations.
-- **Dictionary-based search**: loads configurable word datasets for flexible gameplay and testing.
-- **Modular architecture**: separated components for dictionary handling, letter bag, word metadata, and game logic.
-- **Build support**: includes Makefile/CMake configuration for reproducible builds.
+The game has two parts:
 
-## Technologies
-- C++17
-- Standard Template Library (`vector`, `set`, `string`)
-- CMake / Make
-- File I/O and command-line interfaces
-
-## Project Structure
-```text
-cifras-y-letras-cpp/
-├── src/            # Game logic and implementation files
-├── include/        # Public headers and interfaces
-├── data/           # Dictionary and letter configuration files
-├── docs/           # Project documentation
-├── CMakeLists.txt  # CMake build configuration
-├── Makefile        # Make build configuration
-├── .gitignore
-└── README.md
-```
-
-## Installation
-### Prerequisites
-- A C++17-compatible compiler (GCC, Clang, or MSVC)
-- CMake 3.16+ or Make
-
-### Clone
-```bash
-git clone <repository-url>
-cd cifras-y-letras-cpp
-```
+- **Letras**: the player gets a set of letters and has to form the longest valid word from a dictionary.
+- **Cifras**: the player gets six numbers and a target, and the program searches for an exact or closest result using arithmetic operations.
 
 ## Build
-### With CMake
+
+You need a C++17 compiler and either CMake or Make.
+
+With CMake:
+
 ```bash
 cmake -S . -B build
 cmake --build build
 ```
 
-### With Make
+With Make:
+
 ```bash
+mkdir -p bin obj lib
 make
 ```
 
-## Usage
-### Letters game
-```bash
-./bin/juego letras data/diccionario.txt 9 L
-```
-Arguments:
-- `letras`: game mode
-- `data/diccionario.txt`: dictionary file
-- `9`: number of random letters
-- `L` or `P`: scoring mode (length or points)
+## Run
 
-### Numbers game
+With the CMake build:
+
 ```bash
-./bin/juego cifras
+./build/P_Final letras data/diccionario.txt 9 L
+./build/P_Final cifras
 ```
 
-## Learning Outcomes
-- Designed modular C++ components with clear interfaces and responsibilities.
-- Applied recursive backtracking to constrained search problems.
-- Worked with STL containers, file parsing, and command-line program design.
-- Balanced correctness, readability, and algorithmic efficiency.
+With the Make build:
 
-## Future Improvements
-- Add automated unit tests for dictionary, solver, and game rules.
-- Improve input validation and error reporting.
-- Refactor legacy naming and modernize C++ style.
-- Add CI workflow for build and test automation.
+```bash
+./bin/Juego letras data/diccionario.txt 9 L
+./bin/Juego cifras
+```
 
-## Attribution
-See [ATTRIBUTION.md](ATTRIBUTION.md) for course/student attribution notes.
+The arguments are the game mode, the dictionary file, the number of letters and the scoring mode (`L` for length, `P` for points).
+
+## Notes
+
+The dictionary files in `data/` are sample word lists. The numbers solver uses recursive backtracking, so it can be slow on large inputs.
 
 ## License
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+MIT — see [LICENSE](LICENSE).
